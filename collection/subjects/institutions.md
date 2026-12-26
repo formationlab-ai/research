@@ -2,6 +2,8 @@
 
 Who can change a rule once it is in force?
 
+![Two keys on a ring have different teeth. Opposite them lie a smooth key blank, a file and curls of metal.](../art/institutions-the-uncut-key.jpg)
+
 8 indexed sources · No Lab annotations in this subject
 
 ## A reading suggestion by Formation Lab
@@ -54,3 +56,5 @@ Shibani Santurkar and colleagues · 2023
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

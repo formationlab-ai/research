@@ -2,6 +2,8 @@
 
 Who can redirect a technology?
 
+![Punched cards meet a field of threads. A red thread passes a wooden shuttle and becomes part of a woven flower.](../art/history-the-shuttle.jpg)
+
 5 indexed sources · No Lab annotations in this subject
 
 **[Extending Minds with Generative AI](../works/clark-minds.md)**  
@@ -29,3 +31,5 @@ Norbert Wiener · 1960
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

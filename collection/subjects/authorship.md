@@ -2,6 +2,8 @@
 
 Whose words are in the finished piece?
 
+![A looping line changes from green to red between the tips of a quill and a fountain pen.](../art/authorship-one-stroke.jpg)
+
 9 indexed sources · 2 with a Lab annotation
 
 **[Sentiment Bias in Predictive Text Recommendations Results in Biased Writing](../works/arnold-prediction.md)**  
@@ -46,3 +48,5 @@ Sterling Williams-Ceci and colleagues · 2026
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

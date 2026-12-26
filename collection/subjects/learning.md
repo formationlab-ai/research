@@ -4,6 +4,8 @@ What can a learner still do later?
 
 [Mathematics and programming](../../STUDIES.md#what-can-people-do-when-the-help-stops)
 
+![A red paper boat, a sheet opened along its creases and a smooth sheet with one corner lifting.](../art/learning-the-next-fold.jpg)
+
 14 indexed sources · 5 with a Lab annotation
 
 **[Generative AI without guardrails can harm learning: Evidence from high school mathematics](../works/bastani-mathematics.md)**  
@@ -75,3 +77,5 @@ First posted in 2024. The selected text is the revision of 10 October 2026.
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

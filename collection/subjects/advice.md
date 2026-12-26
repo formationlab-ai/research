@@ -2,6 +2,8 @@
 
 What changes after someone feels heard?
 
+![Two people face each other. Red waves cross the space between them and green waves extend behind them.](../art/advice-between-voices.jpg)
+
 3 indexed sources · No Lab annotations in this subject
 
 ## Conflict repair
@@ -34,3 +36,5 @@ Danica Dillion and colleagues · 2025
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

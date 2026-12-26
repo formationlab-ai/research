@@ -4,6 +4,8 @@ When is accepting advice an act of judgment?
 
 [All 18 works](#all-works)
 
+![A straight line from a pair of dividers winds through mountain contours to the tip of a red pencil.](../art/judgment-the-second-line.jpg)
+
 ## Formation Lab’s reading questions
 
 Three indexed works without Lab annotations. Titles open source records.
@@ -105,3 +107,5 @@ Sterling Williams-Ceci and colleagues · 2026
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

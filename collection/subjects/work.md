@@ -2,6 +2,8 @@
 
 Who decides whether the job was done well?
 
+![A violin scroll, a loose bridge, wood shavings and a tuning fork lie side by side.](../art/work-in-tune.jpg)
+
 10 indexed sources · 3 with a Lab annotation
 
 **[Generative AI at Work](../works/brynjolfsson-work.md)**  
@@ -54,3 +56,5 @@ First posted in 2024. The selected text is the revision of 10 October 2026.
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

@@ -2,6 +2,8 @@
 
 What can a fluent answer establish?
 
+![Five calico cats in crayon, geometric lines, engraving, pixels and folded paper. The paper cat faces the others.](../art/capabilities-five-calicos.jpg)
+
 9 indexed sources · No Lab annotations in this subject
 
 **[On the Measure of Intelligence](../works/chollet-intelligence.md)**  
@@ -43,3 +45,5 @@ Nicholas Sofroniew and colleagues · 2026
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

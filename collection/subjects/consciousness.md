@@ -4,6 +4,8 @@ Could a machine feel anything?
 
 [Follow the selected exchange](../exchanges/seth.md) · Seth’s article, two commentaries and his response to the wider discussion.
 
+![Two sets of ripples cross on dark water. Smaller rings surround a red leaf between them.](../art/consciousness-two-disturbances.jpg)
+
 7 indexed sources · No Lab annotations in this subject
 
 **[Language is primarily a tool for communication rather than thought](../works/fedorenko-language.md)**  
@@ -40,3 +42,5 @@ Suppose a system can use the concept of pain. What evidence would suggest it can
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.

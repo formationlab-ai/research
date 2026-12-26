@@ -2,6 +2,8 @@
 
 Whose views reach the reader?
 
+![A red rectangle encloses one boat and part of a waterfront. A second boat and most of the town lie outside it.](../art/diversity-outside-the-frame.jpg)
+
 6 indexed sources · 1 with a Lab annotation
 
 **[Sentiment Bias in Predictive Text Recommendations Results in Biased Writing](../works/arnold-prediction.md)**  
@@ -32,3 +34,5 @@ Shibani Santurkar and colleagues · 2023
 ---
 
 [Research collection](../README.md) · [Subjects](README.md) · [Bibliography](../find/bibliography.md) · [Authors A–Z](../find/authors.md) · [Lab writing](../writing.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.
