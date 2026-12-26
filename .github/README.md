@@ -2,7 +2,7 @@
 
 Formation Lab is an independent inquiry into human development in the age of artificial intelligence.
 
-<img src="two-cardinals.png" width="100%" alt="A cardinal perches on a branch. Beside an older adult, a child looks up past a laptop showing a pixelated cardinal.">
+<img src="two-cardinals.png" width="100%" alt="A girl and an older man watch a cardinal perched on a branch. The girl’s hand rests on a laptop displaying a pixelated cardinal in flight.">
 
 ## [Research collection](../collection/README.md)
 
