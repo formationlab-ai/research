@@ -4,6 +4,8 @@ Edited by Brandon Lovejoy
 
 **[What improves when AI helps?](../research/what-improves-when-ai-helps.md)** · Research note 01
 
+![One hand holds a lens over a poppy print. Another lifts the last of six smaller poppy prints.](art/note-01-one-and-the-issue.jpg)
+
 ## Questions to revisit
 
 **[Where can the neighbor put April?](walk.md)**  
@@ -66,3 +68,5 @@ Neither study tested this question.
 ---
 
 [Citations and corrections](editions.md) · [Research collection](README.md) · [Subjects](subjects/README.md) · [Bibliography](find/bibliography.md) · [Authors A–Z](find/authors.md)
+
+AI-generated illustration for Formation Lab. No publication or reuse rights granted.
