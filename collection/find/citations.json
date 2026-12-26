@@ -1,0 +1,1703 @@
+[
+  {
+    "id": "10.5210/fm.v29i4.13626",
+    "type": "article-journal",
+    "title": "Field-building and the epistemic culture of AI safety",
+    "author": [
+      {
+        "given": "Shazeda",
+        "family": "Ahmed"
+      },
+      {
+        "given": "Klaudia",
+        "family": "Jaźwińska"
+      },
+      {
+        "given": "Archana",
+        "family": "Ahlawat"
+      },
+      {
+        "given": "Amy",
+        "family": "Winecoff"
+      },
+      {
+        "given": "Mona",
+        "family": "Wang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          14
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.5210/fm.v29i4.13626",
+    "DOI": "10.5210/fm.v29i4.13626",
+    "container-title": "First Monday",
+    "volume": "29",
+    "issue": "4",
+    "note": "Published 14 April 2024"
+  },
+  {
+    "id": "10.20380/gi2018.07",
+    "type": "paper-conference",
+    "title": "Sentiment Bias in Predictive Text Recommendations Results in Biased Writing",
+    "author": [
+      {
+        "given": "Kenneth C.",
+        "family": "Arnold"
+      },
+      {
+        "given": "Krysta",
+        "family": "Chauncey"
+      },
+      {
+        "given": "Krzysztof Z.",
+        "family": "Gajos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "URL": "https://graphicsinterface.org/wp-content/uploads/gi2018-7.pdf",
+    "DOI": "10.20380/gi2018.07",
+    "container-title": "Graphics Interface 2018",
+    "page": "42–49"
+  },
+  {
+    "id": "10.1073/pnas.2422633122",
+    "type": "article-journal",
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "author": [
+      {
+        "given": "Hamsa",
+        "family": "Bastani"
+      },
+      {
+        "given": "Osbert",
+        "family": "Bastani"
+      },
+      {
+        "given": "Alp",
+        "family": "Sungu"
+      },
+      {
+        "given": "Haosen",
+        "family": "Ge"
+      },
+      {
+        "given": "Özge",
+        "family": "Kabakcı"
+      },
+      {
+        "given": "Rei",
+        "family": "Mariman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1073/pnas.2422633122",
+    "DOI": "10.1073/pnas.2422633122",
+    "container-title": "PNAS",
+    "number": "e2422633122",
+    "volume": "122",
+    "issue": "26",
+    "note": "Article e2422633122"
+  },
+  {
+    "id": "10.1093/qje/qjae044",
+    "type": "article-journal",
+    "title": "Generative AI at Work",
+    "author": [
+      {
+        "given": "Erik",
+        "family": "Brynjolfsson"
+      },
+      {
+        "given": "Danielle",
+        "family": "Li"
+      },
+      {
+        "given": "Lindsey",
+        "family": "Raymond"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/qje/qjae044",
+    "DOI": "10.1093/qje/qjae044",
+    "container-title": "The Quarterly Journal of Economics",
+    "page": "889–942",
+    "volume": "140",
+    "issue": "2",
+    "note": "Online 4 February 2025 · Issue May 2025"
+  },
+  {
+    "id": "10.1145/3449287",
+    "type": "article-journal",
+    "title": "To Trust or to Think: Cognitive Forcing Functions Can Reduce Overreliance on AI in AI-assisted Decision-making",
+    "author": [
+      {
+        "given": "Zana",
+        "family": "Buçinca"
+      },
+      {
+        "given": "Maja Barbara",
+        "family": "Malaya"
+      },
+      {
+        "given": "Krzysztof Z.",
+        "family": "Gajos"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3449287",
+    "DOI": "10.1145/3449287",
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "number": "188",
+    "number-of-pages": "21",
+    "volume": "5",
+    "issue": "CSCW1",
+    "note": "Article 188 · 21 pages"
+  },
+  {
+    "id": "10.1126/science.aec8352",
+    "type": "article-journal",
+    "title": "Sycophantic AI decreases prosocial intentions and promotes dependence",
+    "author": [
+      {
+        "given": "Myra",
+        "family": "Cheng"
+      },
+      {
+        "given": "Cinoo",
+        "family": "Lee"
+      },
+      {
+        "given": "Pranav",
+        "family": "Khadpe"
+      },
+      {
+        "given": "Sunny",
+        "family": "Yu"
+      },
+      {
+        "given": "Dyllan",
+        "family": "Han"
+      },
+      {
+        "given": "Dan",
+        "family": "Jurafsky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/science.aec8352",
+    "DOI": "10.1126/science.aec8352",
+    "container-title": "Science",
+    "number": "eaec8352",
+    "volume": "391",
+    "issue": "6792",
+    "note": "Article eaec8352"
+  },
+  {
+    "id": "1911.01547v2",
+    "type": "article",
+    "title": "On the Measure of Intelligence",
+    "author": [
+      {
+        "given": "François",
+        "family": "Chollet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          25
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/1911.01547v2",
+    "archive": "arXiv",
+    "archive_location": "1911.01547v2",
+    "version": "v2",
+    "note": "Revision 25 November 2019"
+  },
+  {
+    "id": "10.1038/s41467-025-59906-9",
+    "type": "article-journal",
+    "title": "Extending Minds with Generative AI",
+    "author": [
+      {
+        "given": "Andy",
+        "family": "Clark"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41467-025-59906-9",
+    "DOI": "10.1038/s41467-025-59906-9",
+    "container-title": "Nature Communications",
+    "number": "4627",
+    "volume": "16",
+    "note": "Article 4627"
+  },
+  {
+    "id": "10.1093/jcr/ucaf040",
+    "type": "article-journal",
+    "title": "AI Companions Reduce Loneliness",
+    "author": [
+      {
+        "given": "Julian",
+        "family": "De Freitas"
+      },
+      {
+        "given": "Zeliha",
+        "family": "Oğuz-Uğuralp"
+      },
+      {
+        "given": "Ahmet Kaan",
+        "family": "Uğuralp"
+      },
+      {
+        "given": "Stefano",
+        "family": "Puntoni"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/jcr/ucaf040",
+    "DOI": "10.1093/jcr/ucaf040",
+    "container-title": "Journal of Consumer Research",
+    "page": "1126–1148",
+    "volume": "52",
+    "issue": "6",
+    "note": "Online 25 June 2025 · Typeset 24 September 2025 · Issue April 2026"
+  },
+  {
+    "id": "10.1596/1813-9450-11125",
+    "type": "report",
+    "title": "From Chalkboards to Chatbots: Evaluating the Impact of Generative AI on Learning Outcomes in Nigeria",
+    "author": [
+      {
+        "given": "Martín",
+        "family": "De Simone"
+      },
+      {
+        "given": "Federico",
+        "family": "Tiberti"
+      },
+      {
+        "given": "Maria",
+        "family": "Barron Rodriguez"
+      },
+      {
+        "given": "Federico",
+        "family": "Manolio"
+      },
+      {
+        "given": "Wuraola",
+        "family": "Mosuro"
+      },
+      {
+        "given": "Eliot Jolomi",
+        "family": "Dikoru"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1596/1813-9450-11125",
+    "DOI": "10.1596/1813-9450-11125",
+    "publisher": "World Bank Policy Research Working Paper",
+    "number": "11125",
+    "note": "Issued May 2025 · Update December 2025"
+  },
+  {
+    "id": "10.1287/orsc.2025.21838",
+    "type": "article-journal",
+    "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+    "author": [
+      {
+        "given": "Fabrizio",
+        "family": "Dell’Acqua"
+      },
+      {
+        "given": "Edward",
+        "family": "McFowland",
+        "suffix": "III"
+      },
+      {
+        "given": "Ethan",
+        "family": "Mollick"
+      },
+      {
+        "given": "Hila",
+        "family": "Lifshitz"
+      },
+      {
+        "given": "Katherine C.",
+        "family": "Kellogg"
+      },
+      {
+        "given": "Saran",
+        "family": "Rajendran"
+      },
+      {
+        "given": "Lisa",
+        "family": "Krayer"
+      },
+      {
+        "given": "François",
+        "family": "Candelon"
+      },
+      {
+        "given": "Karim R.",
+        "family": "Lakhani"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1287/orsc.2025.21838",
+    "DOI": "10.1287/orsc.2025.21838",
+    "container-title": "Organization Science",
+    "page": "403–423",
+    "volume": "37",
+    "issue": "2"
+  },
+  {
+    "id": "10.1073/pnas.1821936116",
+    "type": "article-journal",
+    "title": "Measuring actual learning versus feeling of learning in response to being actively engaged in the classroom",
+    "author": [
+      {
+        "given": "Louis",
+        "family": "Deslauriers"
+      },
+      {
+        "given": "Logan S.",
+        "family": "McCarty"
+      },
+      {
+        "given": "Kelly",
+        "family": "Miller"
+      },
+      {
+        "given": "Kristina",
+        "family": "Callaghan"
+      },
+      {
+        "given": "Greg",
+        "family": "Kestin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1073/pnas.1821936116",
+    "DOI": "10.1073/pnas.1821936116",
+    "container-title": "PNAS",
+    "page": "19251–19257",
+    "volume": "116",
+    "issue": "39"
+  },
+  {
+    "id": "10.1038/s41598-025-86510-0",
+    "type": "article-journal",
+    "title": "AI language model rivals expert ethicist in perceived moral expertise",
+    "author": [
+      {
+        "given": "Danica",
+        "family": "Dillion"
+      },
+      {
+        "given": "Debanjan",
+        "family": "Mondal"
+      },
+      {
+        "given": "Niket",
+        "family": "Tandon"
+      },
+      {
+        "given": "Kurt",
+        "family": "Gray"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41598-025-86510-0",
+    "DOI": "10.1038/s41598-025-86510-0",
+    "container-title": "Scientific Reports",
+    "number": "4084",
+    "volume": "15",
+    "note": "Article 4084"
+  },
+  {
+    "id": "10.1126/sciadv.adn5290",
+    "type": "article-journal",
+    "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+    "author": [
+      {
+        "given": "Anil R.",
+        "family": "Doshi"
+      },
+      {
+        "given": "Oliver P.",
+        "family": "Hauser"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          7,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/sciadv.adn5290",
+    "DOI": "10.1126/sciadv.adn5290",
+    "container-title": "Science Advances",
+    "number": "eadn5290",
+    "volume": "10",
+    "issue": "28",
+    "note": "Published 12 July 2024 · Article eadn5290"
+  },
+  {
+    "id": "10.1145/3637875",
+    "type": "article-journal",
+    "title": "The AI Ghostwriter Effect: When Users do not Perceive Ownership of AI-Generated Text but Self-Declare as Authors",
+    "author": [
+      {
+        "given": "Fiona",
+        "family": "Draxler"
+      },
+      {
+        "given": "Anna",
+        "family": "Werner"
+      },
+      {
+        "given": "Florian",
+        "family": "Lehmann"
+      },
+      {
+        "given": "Matthias",
+        "family": "Hoppe"
+      },
+      {
+        "given": "Albrecht",
+        "family": "Schmidt"
+      },
+      {
+        "given": "Daniel",
+        "family": "Buschek"
+      },
+      {
+        "given": "Robin",
+        "family": "Welsch"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3637875",
+    "DOI": "10.1145/3637875",
+    "container-title": "ACM Transactions on Computer-Human Interaction",
+    "page": "1–40",
+    "number": "25",
+    "volume": "31",
+    "issue": "2",
+    "note": "Article 25"
+  },
+  {
+    "id": "10.1093/pq/pqag029",
+    "type": "article-journal",
+    "title": "Artificial power, domination and control of humanity’s future",
+    "author": [
+      {
+        "given": "William",
+        "family": "D’Alessandro"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          23
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/pq/pqag029",
+    "DOI": "10.1093/pq/pqag029",
+    "container-title": "The Philosophical Quarterly",
+    "number": "pqag029",
+    "note": "Online 23 May 2026 · Article pqag029"
+  },
+  {
+    "id": "AFOSR-3223",
+    "type": "report",
+    "title": "Augmenting Human Intellect: A Conceptual Framework",
+    "author": [
+      {
+        "given": "D. C.",
+        "family": "Engelbart"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1962,
+          10
+        ]
+      ]
+    },
+    "URL": "https://dougengelbart.org/pubs/papers/scanned-original/1962-augment-3906-Augmenting-Human-Intellect-a-Conceptual-Framework.pdf#page=1",
+    "publisher": "Stanford Research Institute",
+    "number": "AFOSR-3223",
+    "note": "Issued October 1962"
+  },
+  {
+    "id": "10.1038/s41586-024-07522-w",
+    "type": "article-journal",
+    "title": "Language is primarily a tool for communication rather than thought",
+    "author": [
+      {
+        "given": "Evelina",
+        "family": "Fedorenko"
+      },
+      {
+        "given": "Steven T.",
+        "family": "Piantadosi"
+      },
+      {
+        "given": "Edward A. F.",
+        "family": "Gibson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41586-024-07522-w",
+    "DOI": "10.1038/s41586-024-07522-w",
+    "container-title": "Nature",
+    "page": "575–586",
+    "volume": "630"
+  },
+  {
+    "id": "10.1017/S0140525X25103476",
+    "type": "article-journal",
+    "title": "Where is the asymmetry between intelligence and consciousness?",
+    "author": [
+      {
+        "given": "Stephen M.",
+        "family": "Fleming"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Shea"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/S0140525X25103476",
+    "DOI": "10.1017/S0140525X25103476",
+    "container-title": "Behavioral and Brain Sciences",
+    "number": "e335",
+    "volume": "49",
+    "note": "Article e335"
+  },
+  {
+    "id": "10.1016/j.tics.2023.08.007",
+    "type": "article-journal",
+    "title": "Bridging the data gap between children and large language models",
+    "author": [
+      {
+        "given": "Michael C.",
+        "family": "Frank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.tics.2023.08.007",
+    "DOI": "10.1016/j.tics.2023.08.007",
+    "container-title": "Trends in Cognitive Sciences",
+    "page": "990–992",
+    "volume": "27",
+    "issue": "11",
+    "note": "Issue November 2023"
+  },
+  {
+    "id": "10.3102/0034654320914744",
+    "type": "article-journal",
+    "title": "The Effects of Writing on Learning in Science, Social Studies, and Mathematics: A Meta-Analysis",
+    "author": [
+      {
+        "given": "Steve",
+        "family": "Graham"
+      },
+      {
+        "given": "Sharlene A.",
+        "family": "Kiuhara"
+      },
+      {
+        "given": "Meade",
+        "family": "MacKay"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.3102/0034654320914744",
+    "DOI": "10.3102/0034654320914744",
+    "container-title": "Review of Educational Research",
+    "page": "179–226",
+    "volume": "90",
+    "issue": "2"
+  },
+  {
+    "id": "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+    "type": "report",
+    "title": "Who’s Aligned to Whom? How AI Agents Shape Experts’ Research Judgment Calls",
+    "author": [
+      {
+        "given": "Amaç",
+        "family": "Herdağdelen"
+      },
+      {
+        "given": "Hailey",
+        "family": "Joren"
+      },
+      {
+        "given": "Alex",
+        "family": "Tamkin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          27
+        ]
+      ]
+    },
+    "URL": "https://www-cdn.anthropic.com/519c17a5d23a794e8b6d50a854048d0b61e0d73a.pdf",
+    "publisher": "Anthropic",
+    "note": "Released 27 October 2026"
+  },
+  {
+    "id": "10.1145/3630106.3658979",
+    "type": "paper-conference",
+    "title": "Collective Constitutional AI: Aligning a Language Model with Public Input",
+    "author": [
+      {
+        "given": "Saffron",
+        "family": "Huang"
+      },
+      {
+        "given": "Divya",
+        "family": "Siddarth"
+      },
+      {
+        "given": "Liane",
+        "family": "Lovitt"
+      },
+      {
+        "given": "Thomas I.",
+        "family": "Liao"
+      },
+      {
+        "given": "Esin",
+        "family": "Durmus"
+      },
+      {
+        "given": "Alex",
+        "family": "Tamkin"
+      },
+      {
+        "given": "Deep",
+        "family": "Ganguli"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3630106.3658979",
+    "DOI": "10.1145/3630106.3658979",
+    "container-title": "ACM FAccT 2024",
+    "page": "1395–1417"
+  },
+  {
+    "id": "10.1145/3711020",
+    "type": "article-journal",
+    "title": "“It was 80% me, 20% AI”: Seeking Authenticity in Co-Writing with Large Language Models",
+    "author": [
+      {
+        "given": "Angel Hsing-Chi",
+        "family": "Hwang"
+      },
+      {
+        "given": "Q. Vera",
+        "family": "Liao"
+      },
+      {
+        "given": "Su Lin",
+        "family": "Blodgett"
+      },
+      {
+        "given": "Alexandra",
+        "family": "Olteanu"
+      },
+      {
+        "given": "Adam",
+        "family": "Trischler"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          4
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3711020",
+    "DOI": "10.1145/3711020",
+    "container-title": "Proceedings of the ACM on Human-Computer Interaction",
+    "number": "CSCW122",
+    "number-of-pages": "41",
+    "volume": "9",
+    "issue": "2",
+    "note": "Issue April 2025 · Article CSCW122 · 41 pages"
+  },
+  {
+    "id": "10.1145/3544548.3581196",
+    "type": "paper-conference",
+    "title": "Co-Writing with Opinionated Language Models Affects Users’ Views",
+    "author": [
+      {
+        "given": "Maurice",
+        "family": "Jakesch"
+      },
+      {
+        "given": "Advait",
+        "family": "Bhat"
+      },
+      {
+        "given": "Daniel",
+        "family": "Buschek"
+      },
+      {
+        "given": "Lior",
+        "family": "Zalmanson"
+      },
+      {
+        "given": "Mor",
+        "family": "Naaman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3544548.3581196",
+    "DOI": "10.1145/3544548.3581196",
+    "container-title": "CHI 2023",
+    "page": "1–15",
+    "number": "111",
+    "note": "Article 111"
+  },
+  {
+    "id": "10.1038/s41598-025-97652-6",
+    "type": "article-journal",
+    "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+    "author": [
+      {
+        "given": "Greg",
+        "family": "Kestin"
+      },
+      {
+        "given": "Kelly",
+        "family": "Miller"
+      },
+      {
+        "given": "Anna",
+        "family": "Klales"
+      },
+      {
+        "given": "Timothy",
+        "family": "Milbourne"
+      },
+      {
+        "given": "Gregorio",
+        "family": "Ponti"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          3
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41598-025-97652-6",
+    "DOI": "10.1038/s41598-025-97652-6",
+    "container-title": "Scientific Reports",
+    "number": "17458",
+    "volume": "15",
+    "note": "Published 3 June 2025 · Article 17458"
+  },
+  {
+    "id": "The Nineteenth Century · March 1890 · 456–475",
+    "type": "article-journal",
+    "title": "Brain Work and Manual Work",
+    "author": [
+      {
+        "given": "Peter",
+        "family": "Kropotkin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1890,
+          3
+        ]
+      ]
+    },
+    "URL": "https://www.marxists.org/reference/archive/kropotkin-peter/1890/brain.htm",
+    "container-title": "The Nineteenth Century",
+    "page": "456–475",
+    "note": "Issue March 1890 · Access via a later transcription."
+  },
+  {
+    "id": "10.1145/3706598.3713778",
+    "type": "paper-conference",
+    "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers",
+    "author": [
+      {
+        "given": "Hao-Ping (Hank)",
+        "family": "Lee"
+      },
+      {
+        "given": "Advait",
+        "family": "Sarkar"
+      },
+      {
+        "given": "Lev",
+        "family": "Tankelevitch"
+      },
+      {
+        "given": "Ian",
+        "family": "Drosos"
+      },
+      {
+        "given": "Sean",
+        "family": "Rintel"
+      },
+      {
+        "given": "Richard",
+        "family": "Banks"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Wilson"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1145/3706598.3713778",
+    "DOI": "10.1145/3706598.3713778",
+    "container-title": "CHI 2025",
+    "page": "1–22",
+    "number": "1121",
+    "note": "Article 1121"
+  },
+  {
+    "id": "10.1093/pnasnexus/pgaf316",
+    "type": "article-journal",
+    "title": "Experimental evidence of the effects of large language models versus web search on depth of learning",
+    "author": [
+      {
+        "given": "Shiri",
+        "family": "Melumad"
+      },
+      {
+        "given": "Jin Ho",
+        "family": "Yun"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1093/pnasnexus/pgaf316",
+    "DOI": "10.1093/pnasnexus/pgaf316",
+    "container-title": "PNAS Nexus",
+    "number": "pgaf316",
+    "volume": "4",
+    "issue": "10",
+    "note": "Issue October 2025 · Article pgaf316"
+  },
+  {
+    "id": "10.2307/3101118",
+    "type": "article-journal",
+    "title": "Authoritarian and Democratic Technics",
+    "author": [
+      {
+        "given": "Lewis",
+        "family": "Mumford"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1964
+        ]
+      ],
+      "season": 4
+    },
+    "URL": "https://doi.org/10.2307/3101118",
+    "DOI": "10.2307/3101118",
+    "container-title": "Technology and Culture",
+    "page": "1–8",
+    "volume": "5",
+    "issue": "1",
+    "note": "Issue Winter 1964"
+  },
+  {
+    "id": "10.1215/00318108-7697863",
+    "type": "article-journal",
+    "title": "Games and the Art of Agency",
+    "author": [
+      {
+        "given": "C. Thi",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1215/00318108-7697863",
+    "DOI": "10.1215/00318108-7697863",
+    "container-title": "The Philosophical Review",
+    "page": "423–462",
+    "volume": "128",
+    "issue": "4"
+  },
+  {
+    "id": "10.26556/jesp.v27i3.3048",
+    "type": "article-journal",
+    "title": "Value Capture",
+    "author": [
+      {
+        "given": "C. Thi",
+        "family": "Nguyen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          5
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.26556/jesp.v27i3.3048",
+    "DOI": "10.26556/jesp.v27i3.3048",
+    "container-title": "Journal of Ethics and Social Philosophy",
+    "page": "469–504",
+    "volume": "27",
+    "issue": "3",
+    "note": "Issue May 2024"
+  },
+  {
+    "id": "10.1126/science.adh2586",
+    "type": "article-journal",
+    "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "author": [
+      {
+        "given": "Shakked",
+        "family": "Noy"
+      },
+      {
+        "given": "Whitney",
+        "family": "Zhang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/science.adh2586",
+    "DOI": "10.1126/science.adh2586",
+    "container-title": "Science",
+    "page": "187–192",
+    "volume": "381",
+    "issue": "6654"
+  },
+  {
+    "id": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/02dec8877fb7c6aa9a79f81661baca7c-Abstract-Conference.html",
+    "type": "paper-conference",
+    "title": "Does Writing with Language Models Reduce Content Diversity?",
+    "author": [
+      {
+        "given": "Vishakh",
+        "family": "Padmakumar"
+      },
+      {
+        "given": "He",
+        "family": "He"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "URL": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/02dec8877fb7c6aa9a79f81661baca7c-Abstract-Conference.html",
+    "container-title": "ICLR 2024"
+  },
+  {
+    "id": "2612.25026v1",
+    "type": "article",
+    "title": "Sentience Engineering: How to Stop Worrying About AI Consciousness",
+    "author": [
+      {
+        "given": "Long",
+        "family": "Phan"
+      },
+      {
+        "given": "Jaehyuk J.",
+        "family": "Lim"
+      },
+      {
+        "given": "Mantas",
+        "family": "Mazeika"
+      },
+      {
+        "given": "Wenyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Kaijian",
+        "family": "Zou"
+      },
+      {
+        "given": "Zheyuan",
+        "family": "Liu"
+      },
+      {
+        "given": "Zhengyang",
+        "family": "Shan"
+      },
+      {
+        "given": "Weiliang",
+        "family": "Zhao"
+      },
+      {
+        "given": "Yaoteng",
+        "family": "Tan"
+      },
+      {
+        "given": "Dan",
+        "family": "Hendrycks"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          15
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2612.25026v1",
+    "archive": "arXiv",
+    "archive_location": "2612.25026v1",
+    "version": "v1",
+    "note": "First posted 15 December 2026"
+  },
+  {
+    "id": "10.1017/S0140525X25103646",
+    "type": "article-journal",
+    "title": "Life is inherently computational, and consciousness probably is too – A commentary on: Conscious artificial intelligence and biological naturalism",
+    "author": [
+      {
+        "given": "Blake",
+        "family": "Richards"
+      },
+      {
+        "given": "Blaise",
+        "family": "Agüera y Arcas"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/S0140525X25103646",
+    "DOI": "10.1017/S0140525X25103646",
+    "container-title": "Behavioral and Brain Sciences",
+    "number": "e355",
+    "volume": "49",
+    "note": "Article e355"
+  },
+  {
+    "id": "10.1016/j.tics.2016.07.002",
+    "type": "article-journal",
+    "title": "Cognitive Offloading",
+    "author": [
+      {
+        "given": "Evan F.",
+        "family": "Risko"
+      },
+      {
+        "given": "Sam J.",
+        "family": "Gilbert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          9
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1016/j.tics.2016.07.002",
+    "DOI": "10.1016/j.tics.2016.07.002",
+    "container-title": "Trends in Cognitive Sciences",
+    "page": "676–688",
+    "volume": "20",
+    "issue": "9",
+    "note": "Issue September 2016"
+  },
+  {
+    "id": "10.1111/j.1467-9280.2006.01693.x",
+    "type": "article-journal",
+    "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+    "author": [
+      {
+        "given": "Henry L.",
+        "family": "Roediger",
+        "suffix": "III"
+      },
+      {
+        "given": "Jeffrey D.",
+        "family": "Karpicke"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2006
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+    "DOI": "10.1111/j.1467-9280.2006.01693.x",
+    "container-title": "Psychological Science",
+    "page": "249–255",
+    "volume": "17",
+    "issue": "3"
+  },
+  {
+    "id": "10.26615/978-954-452-101-1-009",
+    "type": "paper-conference",
+    "title": "Multilingual != Multicultural: Evaluating Gaps Between Multilingual Capabilities and Cultural Alignment in LLMs",
+    "author": [
+      {
+        "given": "Jonathan",
+        "family": "Rystrøm"
+      },
+      {
+        "given": "Hannah Rose",
+        "family": "Kirk"
+      },
+      {
+        "given": "Scott A.",
+        "family": "Hale"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.26615/978-954-452-101-1-009",
+    "DOI": "10.26615/978-954-452-101-1-009",
+    "container-title": "First OMMM workshop at RANLP",
+    "page": "74–85"
+  },
+  {
+    "id": "santurkar23a",
+    "type": "paper-conference",
+    "title": "Whose Opinions Do Language Models Reflect?",
+    "author": [
+      {
+        "given": "Shibani",
+        "family": "Santurkar"
+      },
+      {
+        "given": "Esin",
+        "family": "Durmus"
+      },
+      {
+        "given": "Faisal",
+        "family": "Ladhak"
+      },
+      {
+        "given": "Cinoo",
+        "family": "Lee"
+      },
+      {
+        "given": "Percy",
+        "family": "Liang"
+      },
+      {
+        "given": "Tatsunori",
+        "family": "Hashimoto"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023
+        ]
+      ]
+    },
+    "URL": "https://proceedings.mlr.press/v202/santurkar23a.html",
+    "container-title": "Proceedings of Machine Learning Research",
+    "page": "29971–30004",
+    "volume": "202",
+    "note": "PMLR key santurkar23a"
+  },
+  {
+    "id": "10.1017/S0140525X25000032",
+    "type": "article-journal",
+    "title": "Conscious artificial intelligence and biological naturalism",
+    "author": [
+      {
+        "given": "Anil K.",
+        "family": "Seth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/S0140525X25000032",
+    "DOI": "10.1017/S0140525X25000032",
+    "container-title": "Behavioral and Brain Sciences",
+    "number": "e315",
+    "volume": "49",
+    "note": "Online 21 April 2025 · Article e315"
+  },
+  {
+    "id": "10.1017/S0140525X26106906",
+    "type": "article-journal",
+    "title": "The stuff matters: Consciousness, computation, and biology",
+    "author": [
+      {
+        "given": "Anil K.",
+        "family": "Seth"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1017/S0140525X26106906",
+    "DOI": "10.1017/S0140525X26106906",
+    "container-title": "Behavioral and Brain Sciences",
+    "number": "e366",
+    "volume": "49",
+    "note": "Article e366"
+  },
+  {
+    "id": "2601.20245v3",
+    "type": "article",
+    "title": "How AI Impacts Skill Formation",
+    "author": [
+      {
+        "given": "Judy Hanwen",
+        "family": "Shen"
+      },
+      {
+        "given": "Alex",
+        "family": "Tamkin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          23
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2601.20245v3",
+    "archive": "arXiv",
+    "archive_location": "2601.20245v3",
+    "version": "v3",
+    "note": "Revision 23 November 2026"
+  },
+  {
+    "id": "https://transformer-circuits.pub/2026/emotions/",
+    "type": "webpage",
+    "title": "Emotion Concepts and their Function in a Large Language Model",
+    "author": [
+      {
+        "given": "Nicholas",
+        "family": "Sofroniew"
+      },
+      {
+        "given": "Isaac",
+        "family": "Kauvar"
+      },
+      {
+        "given": "William",
+        "family": "Saunders"
+      },
+      {
+        "given": "Runjin",
+        "family": "Chen"
+      },
+      {
+        "given": "Tom",
+        "family": "Henighan"
+      },
+      {
+        "given": "Sasha",
+        "family": "Hydrie"
+      },
+      {
+        "given": "Craig",
+        "family": "Citro"
+      },
+      {
+        "given": "Adam",
+        "family": "Pearce"
+      },
+      {
+        "given": "Julius",
+        "family": "Tarng"
+      },
+      {
+        "given": "Wes",
+        "family": "Gurnee"
+      },
+      {
+        "given": "Joshua",
+        "family": "Batson"
+      },
+      {
+        "given": "Sam",
+        "family": "Zimmerman"
+      },
+      {
+        "given": "Kelley",
+        "family": "Rivoire"
+      },
+      {
+        "given": "Kyle",
+        "family": "Fish"
+      },
+      {
+        "given": "Chris",
+        "family": "Olah"
+      },
+      {
+        "given": "Jack",
+        "family": "Lindsey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          4,
+          2
+        ]
+      ]
+    },
+    "URL": "https://transformer-circuits.pub/2026/emotions/",
+    "container-title": "Transformer Circuits Thread",
+    "note": "Published 2 April 2026"
+  },
+  {
+    "id": "10.1038/s41562-024-02024-1",
+    "type": "article-journal",
+    "title": "When combinations of humans and AI are useful: A systematic review and meta-analysis",
+    "author": [
+      {
+        "given": "Michelle",
+        "family": "Vaccaro"
+      },
+      {
+        "given": "Abdullah",
+        "family": "Almaatouq"
+      },
+      {
+        "given": "Thomas",
+        "family": "Malone"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          12
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1038/s41562-024-02024-1",
+    "DOI": "10.1038/s41562-024-02024-1",
+    "container-title": "Nature Human Behaviour",
+    "page": "2293–2303",
+    "volume": "8",
+    "issue": "12",
+    "note": "Online 28 October 2024 · Issue December 2024"
+  },
+  {
+    "id": "2410.03017v3",
+    "type": "article",
+    "title": "Tutor CoPilot: A Human-AI Approach for Scaling Real-Time Expertise",
+    "author": [
+      {
+        "given": "Rose E.",
+        "family": "Wang"
+      },
+      {
+        "given": "Ana T.",
+        "family": "Ribeiro"
+      },
+      {
+        "given": "Carly D.",
+        "family": "Robinson"
+      },
+      {
+        "given": "Susanna",
+        "family": "Loeb"
+      },
+      {
+        "given": "Dora",
+        "family": "Demszky"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          10
+        ]
+      ]
+    },
+    "URL": "https://arxiv.org/abs/2410.03017v3",
+    "archive": "arXiv",
+    "archive_location": "2410.03017v3",
+    "version": "v3",
+    "note": "First posted 3 October 2024 · Revision 10 October 2026"
+  },
+  {
+    "id": "10.1126/science.131.3410.1355",
+    "type": "article-journal",
+    "title": "Some Moral and Technical Consequences of Automation",
+    "author": [
+      {
+        "given": "Norbert",
+        "family": "Wiener"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          1960,
+          5,
+          6
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/science.131.3410.1355",
+    "DOI": "10.1126/science.131.3410.1355",
+    "container-title": "Science",
+    "page": "1355–1358",
+    "volume": "131",
+    "issue": "3410",
+    "note": "Published 6 May 1960"
+  },
+  {
+    "id": "10.1126/sciadv.adw5578",
+    "type": "article-journal",
+    "title": "Biased AI writing assistants shift users’ attitudes on societal issues",
+    "author": [
+      {
+        "given": "Sterling",
+        "family": "Williams-Ceci"
+      },
+      {
+        "given": "Maurice",
+        "family": "Jakesch"
+      },
+      {
+        "given": "Advait",
+        "family": "Bhat"
+      },
+      {
+        "given": "Kowe",
+        "family": "Kadoma"
+      },
+      {
+        "given": "Lior",
+        "family": "Zalmanson"
+      },
+      {
+        "given": "Mor",
+        "family": "Naaman"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          11
+        ]
+      ]
+    },
+    "URL": "https://doi.org/10.1126/sciadv.adw5578",
+    "DOI": "10.1126/sciadv.adw5578",
+    "container-title": "Science Advances",
+    "number": "eadw5578",
+    "volume": "12",
+    "issue": "11",
+    "note": "Published 11 March 2026 · Article eadw5578"
+  }
+]
